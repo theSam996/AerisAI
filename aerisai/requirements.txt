@@ -91,6 +91,7 @@ pydeck==0.9.3
 Pygments==2.21.0
 pyparsing==3.3.3
 python-dateutil==2.9.0.post0
+python-dotenv==1.2.4
 python-json-logger==4.2.0
 python-multipart==0.0.32
 PyYAML==6.0.3
@@ -110,6 +111,7 @@ soupsieve==2.10
 stack-data==0.6.3
 starlette==1.7.0
 streamlit==1.65.0
+streamlit-folium==0.27.4
 terminado==0.18.1
 threadpoolctl==3.7.0
 tinycss2==1.5.1
